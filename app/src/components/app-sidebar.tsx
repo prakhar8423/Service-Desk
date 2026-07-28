@@ -5,6 +5,7 @@ import {
   LayoutDashboard,
   ListTodo,
   ShoppingCart,
+  Sparkles,
   Ticket,
   type LucideIcon,
 } from 'lucide-react'
@@ -19,6 +20,7 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/requests', label: 'Requests', icon: ListTodo },
   { to: '/assets', label: 'Assets', icon: Boxes },
   { to: '/kb', label: 'Knowledge base', icon: BookOpen },
+  { to: '/naruto', label: 'Naruto Explorer', icon: Sparkles },
 ]
 
 export function AppSidebar({ onNavigate }: { onNavigate?: () => void }) {

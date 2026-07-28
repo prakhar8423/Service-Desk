@@ -13,6 +13,7 @@ import Assets from '@/routes/Assets'
 import AssetDetail from '@/routes/AssetDetail'
 import KnowledgeBase from '@/routes/KnowledgeBase'
 import Article from '@/routes/Article'
+import NarutoExplorer from '@/routes/NarutoExplorer'
 
 // BrowserRouter (clean URLs, no #). The mount path is never hardcoded here — the engine
 // bakes it in as Vite's `base` (VITE_APP_BASE, see vite.config.ts) and the app reads it
@@ -41,6 +42,7 @@ export default function App() {
           <Route path="/assets/:id" element={<AssetDetail />} />
           <Route path="/kb" element={<KnowledgeBase />} />
           <Route path="/kb/:id" element={<Article />} />
+          <Route path="/naruto" element={<NarutoExplorer />} />
         </Route>
         <Route
           path="*"
