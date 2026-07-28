@@ -26,10 +26,14 @@ export function PageHeader({
 
 export function SectionTitle({ children, className }: { children: React.ReactNode; className?: string }) {
   return (
-    <h2 className={cn('font-heading text-sm font-semibold tracking-tight text-foreground', className)}>
+    <h2
+      className={cn('font-heading text-sm font-semibold tracking-tight text-foreground', className)}
+      style={{
+        color: "#1E80C9"
+      }}>
       {children}
     </h2>
-  )
+  );
 }
 
 export function EmptyState({
